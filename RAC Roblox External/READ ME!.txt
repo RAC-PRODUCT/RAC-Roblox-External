@@ -1,0 +1,5 @@
+1. Click "RACkd.sys" and drag in into the kdmapper
+
+2. Driver have loaded now 
+
+3. you can now open "RAC External"
